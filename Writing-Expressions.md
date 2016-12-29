@@ -1,2 +1,2 @@
-    1 + 3 = 4
+    [all|one] [ModelDefinition] in [property] having
     [Age] > 20
